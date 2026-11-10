@@ -1,3 +1,9 @@
+# Interface atual
+
+Em 10/11/2026 o responsável escolheu a versão simples do Floot. A composição anterior inspirada no Fitmas foi substituída por essa referência, com Barlow Condensed, DM Sans, agenda em lista e navegação compacta. Detalhes e validação em MIGRACAO_FLOOT.md. As logomarcas originais foram preservadas.
+
+## Histórico da direção visual anterior
+
 # Direção visual
 
 Referência indicada pelo responsável: https://tfhtml.themepul.com/fitmas/?storefront=envato-elements.
